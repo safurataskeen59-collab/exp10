@@ -22,7 +22,7 @@ pipeline {
         stage('3. Build & Tag Docker Image') {
             steps {
                 bat """
-                "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe" build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} .
+                "C:\\Users\\ssyed\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} .
                 """
             }
         }
@@ -30,7 +30,7 @@ pipeline {
         stage('4. Push Image to Registry') {
             steps {
                 bat """
-                "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe" push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}
+                "C:\\Users\\ssyed\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}
                 """
             }
         }
